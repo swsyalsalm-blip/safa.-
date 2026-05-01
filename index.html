@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>موقعي</title>
+
+<style>
+
+body {
+  margin: 0;
+  font-family: Arial;
+  direction: rtl;
+  background: url("background.jpg.jpeg") no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+}
+
+/* طبقة داكنة */
+.overlay {
+  background: rgba(0,0,0,0.7);
+  min-height: 100vh;
+}
+
+/* اللوقو */
+.logo {
+  width: 120px;
+  position: absolute;
+  top: 5px;
+  left: 20px;
+  animation: float 3s infinite;
+}
+
+@keyframes float {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-10px);}
+  100% {transform: translateY(0);}
+}
+
+/* الهيدر */
+header {
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  padding: 15px 30px;
+  position: relative;
+  margin-top: 0px;
+}
+
+/* الروابط */
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #00e5ff;
+}
+
+/* النص الرئيسي */
+.hero-text {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #ddd;
+}
+
+/* زر */
+.btn {
+  background: #00e5ff;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: scale(1.1);
+}
+
+/* الفيديو */
+.video-box {
+  display: none;
+  margin-top: 30px;
+  text-align: center;
+}
+
+iframe {
+  width: 80%;
+  height: 400px;
+  border-radius: 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+
+  <img src="لوقو-removebg-preview.png" class="logo">
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="episodes.html">الحلقات</a>
+    <a href="login.html">تسجيل الدخول</a>
+    <a href="reviews.html">آراء المشاهدين</a>
+  </nav>
+
+</header>
+
+<!-- النص خارج الهيدر -->
+<div class="hero-text">
+  <h1>🌸 مرحباً بكم في موقعنا 🌸</h1>
+  <p>استمتع بأفضل الحلقات والمحتوى المميز✨</p>
+
+  <button class="btn" onclick="playVideo()">▶ تشغيل الفيديو</button>
+</div>
+
+<!-- الفيديو -->
+<div class="video-box" id="videoBox">
+  <iframe id="player"></iframe>
+</div>
+
+</div>
+
+<script>
+
+function playVideo(){
+  document.getElementById("videoBox").style.display = "block";
+  document.getElementById("player").src =
+    "https://www.youtube.com/embed/WM0r7pbn030";
+}
+
+</script>
+
+</body>
+</html>

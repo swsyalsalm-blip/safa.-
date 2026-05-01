@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل الدخول</title>
+
+    <!-- ربط ملف CSS الداخلي-->
+    <style>
+        body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* صورة الخلفية */
+    background-image: url('الخلفيه.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* صندوق تسجيل الدخول */
+.login-box {
+    width: 300px;
+    padding: 30px;
+    background: rgba(255,255,255,0.9);
+    margin: 100px auto;
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* اللوقو */
+.logo  {
+    width: 120px;
+    margin-bottom: 20px;
+animation: float 3s infinite;
+}@keyframes float {
+
+    0% {transform: translateY(0);}
+
+    50% {transform: translateY(-10px);}
+
+    100% {transform: translateY(0);}
+}
+/* الحقول */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* الزر */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #6b4e2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #8a6a45;
+}
+/* تأثير عند المرور */
+button:hover {
+    background: #8a6a45;
+}
+    
+    </style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <!-- اللوقو -->
+    <img src="لوقو-removebg-preview.png" class="logo">
+
+    <h2>تسجيل الدخول</h2>
+
+    <form onsubmit="login(event)">
+        <input type="text" id="username" placeholder="اسم المستخدم" required>
+        <br><br>
+        <input type="password" id="username" placeholder=" كلمة مرور" required>
+        <br><br>
+        <button type="submit">دخول</button>
+    </form>
+    <p>إنشاء حساب<a href="register.html">سجل هنا</a></p>
+
+</div>
+<script src="script.js"></script><div class="container">
+
+
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحلقات</title>
+    <style>
+
+        body {
+
+  margin: 0;
+
+  font-family: Arial;
+
+  direction: rtl;
+
+  background: url("لينا.jpeg") no-repeat center center fixed;
+
+  background-size: cover;
+
+  color: rgb(26, 25, 25);
+
+}
+/* اللوقو */
+
+.logo {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  width: 120px;
+  z-index: 999;
+}@keyframes float {
+
+    0% {transform: translateY(0);}
+
+    50% {transform: translateY(-10px);}
+
+    100% {transform: translateY(0);}
+}
+.logo img {
+  width: 120px;
+  animation: float 3s infinite;
+}
+/* اللوقو يبقى يسار */
+
+header .logo {
+
+  position: absolute;
+
+  left: 20px;
+
+  font-weight: bold;
+  
+  
+
+  }
+/* الفيديو */
+
+.video-box {
+
+  margin-bottom: 30px;
+
+  }
+        /* كروت الحلقات */
+
+.cards {
+
+  display: flex;
+flex-direction: column;
+  justify-content: center;
+margin-top: -350px;
+  gap: 15px;
+text-align: center;
+}
+
+
+
+
+
+.card {
+
+  background: rgba(255,255,255,0.1);
+
+  padding: 20px;
+
+  width: 300px;
+
+  border-radius: 10px;
+  text-align: center;
+}
+.card img {
+
+  width: 100%;
+
+  border-radius: 10px;
+
+}
+
+.card:hover {
+
+  transform: scale(1.1);
+  
+
+  }
+    </style>
+</head>
+<body>
+    <div class="logo">
+ <!-- اللوقو -->
+    <img src="لوقو-removebg-preview.png" class="logo">
+    </div>
+  <h1>🎬 الحلقات</h1>
+
+  <!-- الفيديو -->
+
+  <div class="video-box">
+
+    <iframe id="player" width="700" height="400"
+
+    src=""
+
+    frameborder="0" allowfullscreen></iframe>
+
+  </div>
+
+  <!-- الحلقات -->
+
+  <div class="cards">
+
+    <div class="card" onclick="document.getElementById('player').src='https://www.youtube.com/embed/WM0r7pbn030'">
+
+      <img src="p1.jpeg">
+
+    </div>
+<br>
+    <div class="card" onclick="document.getElementById('player').src='https://www.youtube.com/embed/cw3Pqi32jwk'">
+
+      <img src="p2.jpeg">
+
+      
+
+    </div>
+<br>
+    <div class="card" onclick="window.open('https://shdl.ink/a236bY','_blank')">
+
+      <img src="p3.jpeg">
+
+    </div>
+    <br>
+<div class="card" onclick="window.open('https://shdl.ink/M7VVhm','_blank')">
+
+      <img src="p4.jpeg">
+</div>
+      
+
+      
+    <script>
+
+function playVideo(link){
+
+  document.getElementById("player").src = link;
+
+}
+
+</script>
+</body>
+</html>
